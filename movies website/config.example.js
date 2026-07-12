@@ -1,0 +1,4 @@
+window.CONFIG = {
+  TMDB_API_KEY: "your_tmdb_api_key",
+  OMDB_API_KEY: "your_omdb_api_key"
+};
